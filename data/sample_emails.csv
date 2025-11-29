@@ -1,0 +1,5 @@
+id,timestamp,lang,subject,body,expected_sentiment,expected_urgency,expected_topic
+1,2025-11-01,en,Gas smell near gate,"There is a strong gas smell by the north gate. People feel dizzy.",negative,urgent,safety
+2,2025-11-01,ar,تلوث,"لاحظنا بقعة زيت قرب البحر وقد تؤثر على الصيادين.",negative,urgent,environment
+3,2025-11-02,en,Appreciation,"Thanks for quickly clearing the roadblock yesterday!",positive,non_urgent,service_quality
+4,2025-11-02,ar,ازدحام,"حركة المرور أصبحت أبطأ من المعتاد صباحاً.",neutral,non_urgent,traffic
